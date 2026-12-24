@@ -1,0 +1,137 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "company_name": "Postman",
+    "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and streamlines collaboration for building, testing, monitoring, mocking, and governing APIs. It serves individuals, teams, and enterprises with tools such as the Postman CLI, AI‑native features, and private cloud deployments.",
+    "target_audience": "The product is built for developers, API teams, and AI agents that need to design, test, secure, and manage APIs at scale.",
+    "contact_emails": [
+      "help@postman.com",
+      "info-jp@postman.com",
+      "info@postman.com"
+    ],
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO and Co‑founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+        "source": "website"
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "Co‑founder",
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+        "source": "website"
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Co‑founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhijitkane",
+        "source": "website"
+      }
+    ],
+    "company_linkedin": "https://www.linkedin.com/company/postman-platform",
+    "data_confidence_score": 0.98,
+    "pages_crawled": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/pricing/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/company/contact-sales/",
+      "https://www.postman.com/postman-enterprise/"
+    ],
+    "raw_html_chars": 3020842,
+    "llm_context_chars": 12327,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 3093,
+      "completion_tokens": 377,
+      "estimated_cost_usd": 0.001288
+    },
+    "errors": []
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "company_name": "Supabase",
+    "company_overview": "Supabase is an open‑source Postgres development platform that adds authentication, realtime, storage, RESTful APIs, edge functions, and vector embeddings to a full Postgres database. It enables developers to build, scale, and manage applications quickly, from hobby projects to million‑user services.",
+    "target_audience": "Supabase is built for developers who need a full‑stack backend platform with integrated database, auth, realtime, and storage capabilities.",
+    "contact_emails": [
+      "abuse@supabase.com",
+      "help-events@supabase.com",
+      "legal@supabase.com",
+      "privacy@supabase.com",
+      "security@supabase.com"
+    ],
+    "leadership": [
+      {
+        "name": "Paul Copplestone",
+        "role": "CEO & Co-Founder",
+        "linkedin_url": "https://www.linkedin.com/in/paulcopplestone",
+        "source": "search"
+      },
+      {
+        "name": "Ant Wilson",
+        "role": "Co-Founder & CTO",
+        "linkedin_url": "https://www.linkedin.com/in/ant-wilson-46179937",
+        "source": "search"
+      }
+    ],
+    "company_linkedin": null,
+    "data_confidence_score": 0.93,
+    "pages_crawled": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/pricing",
+      "https://supabase.com/customers",
+      "https://supabase.com/careers"
+    ],
+    "raw_html_chars": 3867128,
+    "llm_context_chars": 16010,
+    "usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 10064,
+      "completion_tokens": 334,
+      "estimated_cost_usd": 0.003558
+    },
+    "errors": []
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "company_name": "Vapi",
+    "company_overview": "Vapi provides a unified platform for building, deploying, and managing voice AI agents with enterprise‑grade scalability, monitoring, and compliance features. The service offers API‑native integration, real‑time audio infrastructure, and support packages tailored for teams from early builders to large enterprises.",
+    "target_audience": "The product is built for developers, builders, and enterprise teams that need reliable, scalable voice AI agents for use cases such as lead qualification, customer support, and appointment scheduling.",
+    "contact_emails": [
+      "support@vapi.ai"
+    ],
+    "leadership": [
+      {
+        "name": "Jordan Dearsley",
+        "role": "Founder, CEO",
+        "linkedin_url": "https://www.linkedin.com/in/jordandearsley",
+        "source": "search"
+      }
+    ],
+    "company_linkedin": "https://www.linkedin.com/company/vapi-ai",
+    "data_confidence_score": 0.84,
+    "pages_crawled": [
+      "https://vapi.ai/",
+      "https://vapi.ai/sales",
+      "https://docs.vapi.ai/support",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/customers",
+      "https://vapi.ai/careers"
+    ],
+    "raw_html_chars": 6201179,
+    "llm_context_chars": 14084,
+    "usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 5923,
+      "completion_tokens": 368,
+      "estimated_cost_usd": 0.002216
+    },
+    "errors": []
+  }
+]
