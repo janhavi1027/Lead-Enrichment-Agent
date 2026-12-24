@@ -6,6 +6,8 @@ leadership (with LinkedIn URLs) and a confidence score.
 
 ![Architecture](docs/architecture.png)
 
+**Sample output:** [output/output.json](output/output.json)
+
 ## Features
 - Playwright rendering for JavaScript-heavy sites, with retries and bot-block detection
 - Subpage discovery (about, team, company, contact, pricing) with fallback paths
